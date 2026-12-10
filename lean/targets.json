@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-061307-F5D9-PahujaRSKSymmetricMinimizers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every partition $\\lambda$ with exactly $n$ positive parts, every inversion-minimizing $n\\times n$ matrix $M=(m_{ij})$ of Robinson–Schensted–Knuth (RSK) shape $\\lambda$ is symmetric. That is, $m_{ij}=m_{ji}$ for all $1\\le i,j\\le n$.",
+          "title": "Symmetry of inversion-minimizing matrices of fixed RSK shape (Pahuja’s Conjecture 1.1)",
+          "value": "Transposition preserves the RSK shape and inversion count, so transposing a minimizer gives a minimizer of the same shape. The conjecture asks whether transposition fixes every minimizer individually."
+        },
+        "zh": {
+          "statement": "对任意恰有 $n$ 个正整数部分的分拆 $\\lambda$，每个 Robinson–Schensted–Knuth（RSK）形状为 $\\lambda$ 且逆序数达到最小的 $n\\times n$ 矩阵 $M=(m_{ij})$ 都对称，即对所有 $1\\le i,j\\le n$ 都有 $m_{ij}=m_{ji}$。",
+          "title": "Pahuja 猜想 1.1 的对称性子句（固定 RSK 形状下的逆序数最小矩阵）",
+          "value": "转置保持 RSK 形状和逆序数，因此最小矩阵的转置仍是同一形状的最小矩阵。猜想问转置是否固定每一个最小矩阵。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Nimisha Pahuja"
+        ],
+        "locator": "§1, p. 2, Conjecture 1.1, from the opening quantifiers through the displayed symmetry equality, and the preceding paragraph defining minimality. The symmetry clause is restated in §4, p. 8.",
+        "path": "README.md",
+        "prior_credit": "Pahuja posed the general symmetry claim and proved the two-row case in Theorem 4.1. The TrureTuring contributors’ fixed declaration concerns the separate Hankel condition at shape $(8,8,1,1)$.",
+        "revision": "a945edabe064549703a9218b31b1cf4b656abaac",
+        "sha256": "10b158f3c173d79aabec358d7945f645545cea284d219fdc50cab84db5baf4b0"
+      },
+      "state": "preparing",
+      "target_digest": "445c34e51d29d02c151d3dbab46788cc29f0766d488b390ce8db7f596b425379"
+    }
+  }
 }
