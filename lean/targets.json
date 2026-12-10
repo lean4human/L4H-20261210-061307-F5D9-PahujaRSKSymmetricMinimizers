@@ -24,6 +24,30 @@
           "value": "转置保持 RSK 形状和逆序数，因此最小矩阵的转置仍是同一形状的最小矩阵。猜想问转置是否固定每一个最小矩阵。"
         }
       },
+      "review": {
+        "boundary_cases": "The n = 1 case is included and costs zero. Equal partition parts and zero matrix entries are permitted. Equal row-insertion labels do not bump, and inversion pairs require both strict inequalities. For an empty partition, the paper concerns positive parts and nonempty sizes, and the empty-index symmetry equality would in any event be vacuous.",
+        "correspondence": {
+          "conclusion": "For every pair i,j of indices the matrix entries M i j and M j i are equal. This is the displayed symmetry equality in the source with labels shifted from 1 through n to 0 through n−1.",
+          "correspondence": "The target quantifiers range over exactly the same matrices and shapes. The label shift preserves lexicographic order, strict bumping and the crossed-pair inversion condition. The minimum predicate permits ties and the final equality has the same positive direction.",
+          "definitions": "Section 2 pp.3–4 gives positive decreasing partitions. Section 3 pp.5–6 fixes the lexicographic biword and multiplicity-product inversion count, and §3.1 pp.6–7 fixes the strict row-bumping algorithm and common tableau shape. All these are defined directly in the target.",
+          "hypotheses": "For all positive n and lists of exactly n positive weakly decreasing parts, the candidate is a nonnegative natural-entry n by n matrix with the prescribed insertion shape and minimal inversion count against all matrices of that size and shape.",
+          "reviewer": "site-review-oddzXUFq_3i53VgxvqHPkeKeWm2NYCGHYY0yLg0iiB4",
+          "scope": "The frozen original statement explicitly selects the independently answerable symmetry assertion of Conjecture 1.1. The full conjecture has a further Hankel clause registered separately, and the numerical unrestricted minimum is another research question. Theorem 4.1 is a partial solution at n = 2.",
+          "source_statement": "Conjecture 1.1 on p.2 first asserts symmetry of every minimal matrix of a partition with n parts and size n by n. The same assertion is repeated on p.8, with the minimality definition in the paragraph before Conjecture 1.1."
+        },
+        "dependencies": "The frozen file imports Mathlib and defines all RSK and minimality predicates from natural numbers, lists and finite sums. The correspondence in this review is checked by reading the exact definitions. Server elaboration and repository CI supply formal validation.",
+        "domains": "Positive natural n, List Nat of exactly n positive weakly decreasing entries, and all functions Fin n → Fin n → Nat. This captures nonnegative integer entries with no prescribed upper bound or total weight beyond that enforced by the RSK shape.",
+        "evidence": {
+          "audit_sha256": "5d8bdffcc224dbaf491ac23999f0f828d740c39d672c7c5fc177324e9e5053cf",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e070cceb8ca970f81ff0f8624c5e0f8e67ccea9b20895a3a272198e3faa381d2"
+        },
+        "nonvacuity": "The matrix [1] at size one produces the single-entry tableau of shape [1] and has zero inversions. More generally the source explicitly proves the case of two positive parts in Theorem 4.1. The target requires the universal conclusion whenever a matrix actually attains the fixed-shape minimum.",
+        "preparer": "site-publication-a945edabe064549703a9218b31b1cf4b656abaac",
+        "reviewer": "site-review-oddzXUFq_3i53VgxvqHPkeKeWm2NYCGHYY0yLg0iiB4",
+        "source_sha256": "10b158f3c173d79aabec358d7945f645545cea284d219fdc50cab84db5baf4b0",
+        "target_digest": "445c34e51d29d02c151d3dbab46788cc29f0766d488b390ce8db7f596b425379"
+      },
       "source": {
         "authors": [
           "Nimisha Pahuja"
@@ -34,7 +58,7 @@
         "revision": "a945edabe064549703a9218b31b1cf4b656abaac",
         "sha256": "10b158f3c173d79aabec358d7945f645545cea284d219fdc50cab84db5baf4b0"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "445c34e51d29d02c151d3dbab46788cc29f0766d488b390ce8db7f596b425379"
     }
   }
